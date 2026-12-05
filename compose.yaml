@@ -5,7 +5,7 @@ services:
     networks:
       proxy:
         aliases:
-          - focus-planner-web
+          - vramcalc-web
 
 networks:
   proxy:

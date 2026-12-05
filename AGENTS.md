@@ -1,4 +1,4 @@
-# solo-chassis guidance
+# VRAM Calculator guidance
 
 ## Identity and Git
 

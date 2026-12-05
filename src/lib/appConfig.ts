@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "31",
+  APP_SLUG: "vramcalc",
+  APP_NAME: "Local LLM VRAM Calculator",
+  APP_SHORT_NAME: "VRAM Calc",
+  APP_TAGLINE: "Estimate model weights, KV-cache memory, and hardware fit before loading an LLM on your own GPU.",
+  CATEGORY: "ai",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };

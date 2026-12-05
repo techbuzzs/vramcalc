@@ -13,10 +13,11 @@ export function initializeSeo() {
   document.querySelector('meta[property="og:description"]')?.setAttribute("content", APP_CONFIG.APP_TAGLINE);
   const base = new URL(import.meta.env.BASE_URL, window.location.origin);
   document.querySelector('meta[property="og:image"]')?.setAttribute("content", new URL("og-card.png", base).href);
-  setCanonical(window.location.href);
+  setCanonical("https://vramcalc.004044.xyz");
 
   return loadRegistry().then((apps) => {
-    const primary = httpsUrl(currentApp(apps)?.primaryUrl);
+    const app = currentApp(apps);
+    const primary = app?.status === "live" ? httpsUrl(app.primaryUrl) : undefined;
     if (primary) setCanonical(primary);
     return apps;
   });

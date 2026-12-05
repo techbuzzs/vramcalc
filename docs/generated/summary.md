@@ -1,5 +1,11 @@
 # Commit summaries
 
+## feat: launch the local LLM VRAM calculator
+
+- Add architecture-aware memory estimates, quantized KV savings, hardware fits, and ready-to-copy local runtime commands.
+- Persist model setups and hardware profiles and support sharing and JSON backup.
+- Configure offline PWA assets, GitHub Pages Actions, and the Z4 reverse proxy.
+
 ## fix: bypass caching for the public service worker
 
 - Prevent browser and Cloudflare caches from holding the service worker script between deployments. Keep immutable caching for the generated, fingerprinted assets.

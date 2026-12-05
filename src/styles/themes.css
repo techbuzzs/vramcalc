@@ -113,3 +113,18 @@
   padding: .62rem .95rem;
 }
 :root[data-theme="tactile-pop"] :is(.ui-card, .ui-btn-primary) { border-width: 2px; border-color: var(--border); }
+
+:root {
+  --memory-cache: #4777b9;
+  --memory-runtime: #a76b38;
+  --fit-ok: #246642;
+  --fit-warn: #865209;
+  --fit-over: #a12f39;
+}
+:root:is([data-theme="terminal-dark"], [data-theme="midnight-indigo"]) {
+  --memory-cache: #6faee0;
+  --memory-runtime: #e4ab68;
+  --fit-ok: #75e2a5;
+  --fit-warn: #f1c374;
+  --fit-over: #ff9ca5;
+}
