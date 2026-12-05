@@ -1,5 +1,9 @@
 # Local LLM VRAM Calculator
 
+The primary app is [https://vramcalc.0040444.xyz](https://vramcalc.0040444.xyz/) on Cloudflare Pages. The [previous public address](https://vramcalc.004044.xyz/) still opens a working copy.
+
+Publish the root build with `npx wrangler pages deploy dist --project-name vramcalc --branch main`.
+
 App #31 in the 004044 directory estimates model weights, KV cache, and runtime memory for local inference. It runs in the browser and works offline after its first successful PWA load.
 
 ## Development

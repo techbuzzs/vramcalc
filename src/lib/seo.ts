@@ -13,7 +13,7 @@ export function initializeSeo() {
   document.querySelector('meta[property="og:description"]')?.setAttribute("content", APP_CONFIG.APP_TAGLINE);
   const base = new URL(import.meta.env.BASE_URL, window.location.origin);
   document.querySelector('meta[property="og:image"]')?.setAttribute("content", new URL("og-card.png", base).href);
-  setCanonical("https://vramcalc.004044.xyz");
+  setCanonical("https://vramcalc.0040444.xyz");
 
   return loadRegistry().then((apps) => {
     const app = currentApp(apps);

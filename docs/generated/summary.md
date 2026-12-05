@@ -1,5 +1,10 @@
 # Commit summaries
 
+## chore: move the primary app to 0040444.xyz
+
+- Set the canonical app URL and browser metadata to the primary Cloudflare Pages address.
+- Document the original public copy and keep its existing route.
+
 ## feat: launch the local LLM VRAM calculator
 
 - Add architecture-aware memory estimates, quantized KV savings, hardware fits, and ready-to-copy local runtime commands.

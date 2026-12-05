@@ -111,7 +111,7 @@ export default function App() {
       `${model.context.toLocaleString()} tokens per sequence · ${model.batch} sequences · ${cacheFormats[model.cache].name} KV`,
       `Weights ${formatGb(memory.weights)} | KV cache ${formatGb(memory.cache)} | Overhead ${formatGb(memory.overhead)}`,
       `Estimated total ${formatGb(memory.total)} · ${selected.name}: ${fitLabels[fit.status]}, ${fit.percent}% layers`,
-      "https://vramcalc.004044.xyz",
+      "https://vramcalc.0040444.xyz",
     ].join("\n"), "share", "Estimate copied.");
   }
 
