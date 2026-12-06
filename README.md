@@ -45,4 +45,6 @@ $config = node deploy/package-ai.mjs
 npx wrangler deploy --config $config
 ```
 
-Pass --stage to package a release without public routes. The Worker serves the 004044.xyz hostnames. The corresponding 0040444.xyz hostnames use Vercel.
+The Worker serves the 004044.xyz hostnames. The corresponding 0040444.xyz hostnames use Vercel.
+
+The apps-router Worker receives public requests on 004044.xyz and forwards them to this category through a service binding. Publish the category asset bundle using the commands above. The category deployment sets no direct public routes. [Router source and release notes](https://github.com/techbuzzs/apps-hub/tree/main/deploy/apps-router)

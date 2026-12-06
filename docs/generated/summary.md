@@ -34,3 +34,8 @@
 
 - Add reciprocal links between the Cloudflare and Vercel copies.
 - Package the ten AI and Hardware apps for the shared Workers Static Assets deployment.
+
+## chore: serve the category through the wildcard router
+
+- Remove direct Custom Domain declarations from the shared category deployment.
+- Document the apps-router service binding and keep the category recovery origin.
