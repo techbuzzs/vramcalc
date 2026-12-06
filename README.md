@@ -35,3 +35,14 @@ On Z4, build and start with `docker compose up -d --build`. Install `deploy/ngin
 GitHub Pages can serve the standard project URL alongside the Z4 deployment. Moving the public hostname to GitHub Pages requires its DNS CNAME to point to the GitHub Pages host and GitHub to provision HTTPS.
 
 The requested Capacitor ID is `xyz.004044.vramcalc`. Capacitor rejects the numeric-only package segment. Choose a letter-led ID such as `xyz.apps004044.vramcalc` before packaging Android.
+
+## Shared AI and Hardware Worker
+
+Build the sibling apps listed in deploy/ai-apps.mjs, then run these commands from this repository.
+
+```powershell
+$config = node deploy/package-ai.mjs
+npx wrangler deploy --config $config
+```
+
+Pass --stage to package a release without public routes. The Worker serves the 004044.xyz hostnames. The corresponding 0040444.xyz hostnames use Vercel.

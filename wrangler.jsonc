@@ -1,0 +1,55 @@
+{
+  "name": "ai-tools",
+  "main": "deploy/ai-worker.mjs",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "vramcalc.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "tokencost.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "attnviz.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "ragchunk.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "promptdiff.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "jsonschema.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "imgaspect.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "ctxbudget.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "jsonlprep.004044.xyz",
+      "custom_domain": true
+    },
+    {
+      "pattern": "llamacli.004044.xyz",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./.ai-assets",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  }
+}
